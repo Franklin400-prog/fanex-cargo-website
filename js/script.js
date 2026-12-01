@@ -26,6 +26,19 @@ window.addEventListener("scroll", () => {
 });
 // FANEX SHIPPING QUOTE FORM
 
+
+
+quoteForm.addEventListener("submit", function (event) {
+  event.preventconst quoteForm = document.getElementById("quote-form");Default();
+
+  const name = document.getElementById("customer-name").value;
+  const email = document.getElementById("customer-email").value;
+  const shipment = document.getElementById("shipment-type").value;
+  const pickup = document.getElementById("pickup-location").value;
+  const destination = document.getElementById("delivery-location").value;
+  const message = document.getElementById("customer-message").value;
+
+  const whatsappMessage = `
 const quoteForm = document.getElementById("quote-form");
 
 quoteForm.addEventListener("submit", function (event) {
@@ -53,12 +66,13 @@ Additional Information:
 ${message}
   `;
 
-  const whatsappURL = `https://wa.me/2348033833767?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappURL =
+    `https://wa.me/2348033833767?text=${encodeURIComponent(whatsappMessage)}`;
 
- window.open(whatsappURL, "_blank");
+  document.getElementById("form-status").textContent =
+    "Your enquiry is ready! Complete sending it through WhatsApp.";
 
-document.getElementById("form-status").textContent =
-  "Your enquiry is ready! Complete sending it through WhatsApp.";
+  window.open(whatsappURL, "_blank");
 });
   // MOBILE NAVIGATION MENU
 
